@@ -1,4 +1,6 @@
-# JV Music Assistant
+# Jv-music-acessory
+
+## JV Music Assistant
 
 Aplicação web pessoal, responsiva, que acessa a Spotify Web API diretamente do navegador. A autenticação usa OAuth 2.0 Authorization Code com PKCE; não há senha do Spotify, client secret ou token de IA no código.
 
